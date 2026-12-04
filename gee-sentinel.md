@@ -7,8 +7,8 @@ They were stored in a separate script and called using the require() function.
 **Import and filtering**  
 The following steps are performed in this section:
 - The dataset Harmonized Sentinel-2 MSI: MultiSpectral Instrument, Level-2A (SR) is imported
-- The dataset is filtered to area of interest, and months and years of interest
-- Sentinel-2 uses a modified version of the Military Grid Reference System to designate tiles, tile 19TCH will be used as an example here
+- The dataset is filtered to area of interest (here, an imagined area covering Cape Ann, Massachusetts), and months and years of interest
+- Sentinel-2 uses a modified version of the Military Grid Reference System to designate tiles, tile 19TCH will be used as an example here as it encompasses Cape Ann
 - The zenith angle is filtered to ensure only daytime images are used
 
 ```
