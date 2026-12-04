@@ -29,12 +29,12 @@ The following datasets were used in the course of this research:
 
 **Research data**  
 The following files contain species occurrence data for each of the corresponding taxa. The bulk of the data is from GBIF.org. Some observations were added from additional sources (as noted in the tylerAcquisition column), and in some cases the coordinates and coordinate uncertainty of observations originating from GBIF were adjusted (as noted in the tylerGeoreferenceRemarks column).
-- [occurrence-agarum-clathratum.csv](https://github.com/c-tyler/wgom-maxent/blob/main/occurrence-agarum-clathratum.csv)
-- [occurrence-bonnemaisonia-hamifera.csv](https://github.com/c-tyler/wgom-maxent/blob/main/occurrence-bonnemaisonia-hamifera.csv)
-- [occurrence-codium-fragile.csv](https://github.com/c-tyler/wgom-maxent/blob/main/occurrence-codium-fragile.csv)
-- [occurrence-colpomenia-peregrina.csv](https://github.com/c-tyler/wgom-maxent/blob/main/occurrence-colpomenia-peregrina.csv)
-- [occurrence-dasysiphonia-japonica.csv](https://github.com/c-tyler/wgom-maxent/blob/main/occurrence-dasysiphonia-japonica.csv)
-- [occurrence-saccharina-latissima.csv](https://github.com/c-tyler/wgom-maxent/blob/main/occurrence-saccharina-latissima.csv)
+- [occurrence-agarum-clathratum.csv](https://github.com/c-tyler/wgomMaxent-repository/blob/main/occurrence-agarum-clathratum.csv)
+- [occurrence-bonnemaisonia-hamifera.csv](https://github.com/c-tyler/wgomMaxent-repository/blob/main/occurrence-bonnemaisonia-hamifera.csv)
+- [occurrence-codium-fragile.csv](https://github.com/c-tyler/wgomMaxent-repository/blob/main/occurrence-codium-fragile.csv)
+- [occurrence-colpomenia-peregrina.csv](https://github.com/c-tyler/wgomMaxent-repository/blob/main/occurrence-colpomenia-peregrina.csv)
+- [occurrence-dasysiphonia-japonica.csv](https://github.com/c-tyler/wgomMaxent-repository/blob/main/occurrence-dasysiphonia-japonica.csv)
+- [occurrence-saccharina-latissima.csv](https://github.com/c-tyler/wgomMaxent-repository/blob/main/occurrence-saccharina-latissima.csv)
 
 **Research code**  
 The following Google Earth Engine JavaScript code was written and used in this research:
