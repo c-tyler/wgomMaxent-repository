@@ -1,7 +1,7 @@
 **About**  
 This code was created in Google Earth Engine using JavaScript.  
 It details the steps of collecting and sorting Sentinel-2 imagery, processing it, and exporting data pertaining to the Normalized Difference Turbidity Index and the Normalized Difference Chlorophyll Index in the Gulf of Maine.  
-Several functions are mapped in this script. They are described in [gee-sentinel_tools]([gee-sentinel_tools](https://github.com/c-tyler/wgom-maxent/edit/main/gee-sentinel_tools.md)).  
+Several functions are mapped in this script. They are described in [gee-sentinel_tools](https://github.com/c-tyler/wgomMaxent-repository/blob/main/gee-sentinel_tools.md).  
 They were stored in a separate script and called using the require() function.
 
 **Import and filtering**  
